@@ -5,7 +5,7 @@ A lightweight Tic-Tac-Toe engine for exploring intelligent agents, reinforcement
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+" />
   <img src="https://img.shields.io/badge/MLPRegressor-Scikit%20Learn-F7931E?logo=scikit-learn&logoColor=white" alt="Scikit Learn" />
-  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" />
+  <img src="https://img.shields.io/badge/License-GPL-3.0-green.svg" alt="GPL-3.0 License" />
 </p>
 
 ## Languages
@@ -165,5 +165,5 @@ This agent gives more weight to strategically decisive actions near the end of t
 
 ## License
 
-This project is distributed under the MIT License. See [LICENSE](LICENSE).
+This project is distributed under the GPL-3.0 License. See [LICENSE](LICENSE).
 
